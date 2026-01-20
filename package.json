@@ -25,10 +25,14 @@
     "remove",
     "clean"
   ],
-  "author": "",
+  "author": "ixpl0",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/ixpl0/ai-watermark-remover.git"
+  },
+  "homepage": "https://github.com/ixpl0/ai-watermark-remover#readme",
+  "bugs": {
+    "url": "https://github.com/ixpl0/ai-watermark-remover/issues"
   },
   "license": "MIT",
   "dependencies": {
